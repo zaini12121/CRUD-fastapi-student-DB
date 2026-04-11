@@ -73,7 +73,7 @@ This project is a fully functional backend API built with **FastAPI** to manage 
 
 ## 👨‍💻 Author
 
-- **HAFIZ ZAIN**
+- **M ZAIN UL ABDIN**
 - Student at **SMIT**
 
 Feel free to explore the code, report issues, or suggest improvements!
